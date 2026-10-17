@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Table | Your Restaurant Name</title>
+  <meta name="description" content="Reserve a table at Your Restaurant Name. Opening hours, location and contact details. Demo website by Raymelz.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="reservation">
+  <div class="preloader"><div class="plate-loader"></div><span>Preparing your table…</span></div>
+  <div id="site-header"></div>
+
+  <div class="page-hero">
+    <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1900&q=75')"></div>
+    <div class="wrap">
+      <div class="crumbs fade-in"><a href="index.html">Home</a> / Book a Table</div>
+      <span class="script fade-in d1">We Saved You a Seat</span>
+      <h1 class="fade-in d2">Book a <em>Table</em></h1>
+      <p class="fade-in d3">Guests reserve their table online in under a minute: pick a date, time and party size. You get every booking straight to your email or WhatsApp.</p>
+      <div class="note note-dark fade-in d4"><b>Raymelz note:</b> Reservations can be sent to your email, WhatsApp or Google Sheet. Your choice.</div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap book-grid">
+      <div class="book-card reveal from-left">
+        <h2>Reserve your table</h2>
+        <p>Fill in the details and we'll confirm your booking within 15 minutes.</p>
+        <form class="js-form">
+          <div class="form-grid">
+            <div class="field"><label>Your name *</label><input name="name" required placeholder="Full name"></div>
+            <div class="field"><label>Phone *</label><input type="tel" required placeholder="+91"></div>
+            <div class="field"><label>Date *</label><input type="date" id="bookDate" required></div>
+            <div class="field"><label>Occasion</label><select><option>Casual dining</option><option>Birthday</option><option>Anniversary</option><option>Date night</option><option>Business meal</option><option>Family get-together</option></select></div>
+            <div class="field full"><label>Number of guests</label>
+              <div class="guests">
+                <label><input type="radio" name="g" value="1"><span>1</span></label>
+                <label><input type="radio" name="g" value="2" checked><span>2</span></label>
+                <label><input type="radio" name="g" value="3"><span>3</span></label>
+                <label><input type="radio" name="g" value="4"><span>4</span></label>
+                <label><input type="radio" name="g" value="5"><span>5</span></label>
+                <label><input type="radio" name="g" value="6"><span>6</span></label>
+                <label><input type="radio" name="g" value="8+"><span>8+</span></label>
+              </div>
+            </div>
+            <div class="field full"><label>Preferred time</label>
+              <div class="slots">
+                <label><input type="radio" name="t"><span>12:30 PM</span></label>
+                <label><input type="radio" name="t"><span>1:30 PM</span></label>
+                <label><span class="full">2:30 PM</span></label>
+                <label><input type="radio" name="t"><span>7:00 PM</span></label>
+                <label><input type="radio" name="t" checked><span>8:00 PM</span></label>
+                <label><span class="full">9:00 PM</span></label>
+                <label><input type="radio" name="t"><span>10:00 PM</span></label>
+              </div>
+            </div>
+            <div class="field full"><label>Special requests</label><textarea placeholder="Window seat, high chair, cake arrangement, dietary needs…"></textarea></div>
+          </div>
+          <div class="form-foot">
+            <small>No advance payment needed. Free cancellation up to 2 hours before.</small>
+            <button class="btn btn-primary" type="submit">Confirm Booking <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </form>
+        <div class="form-ok">
+          <div class="ok-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12l5 5L20 7"/></svg></div>
+          <h3>Table requested!</h3>
+          <p>We'll confirm your booking on WhatsApp within 15 minutes. See you soon!</p>
+        </div>
+      </div>
+
+      <div class="info-stack">
+        <div class="info-card reveal from-right">
+          <h3>Opening Hours</h3>
+          <ul class="hours">
+            <li data-day="1"><span>Monday</span><span>11 AM – 11 PM</span></li>
+            <li data-day="2"><span>Tuesday</span><span>11 AM – 11 PM</span></li>
+            <li data-day="3"><span>Wednesday</span><span>11 AM – 11 PM</span></li>
+            <li data-day="4"><span>Thursday</span><span>11 AM – 11 PM</span></li>
+            <li data-day="5"><span>Friday</span><span>11 AM – 12 AM</span></li>
+            <li data-day="6"><span>Saturday</span><span>11 AM – 12 AM</span></li>
+            <li data-day="0"><span>Sunday</span><span>9 AM – 11 PM</span></li>
+          </ul>
+        </div>
+        <div class="info-card reveal from-right" style="--d:.15s">
+          <h3>Find Us</h3>
+          <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><div><b>Address</b>Your Street Name, Area,<br>Your City – 600001</div></div>
+          <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.8 2z"/></svg><div><b>Call / WhatsApp</b><a href="tel:+919876543210">+91 98765 43210</a></div></div>
+          <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><div><b>Email</b>hello@yourrestaurant.com</div></div>
+          <a href="https://www.google.com/maps?q=Chennai,India" target="_blank" rel="noopener" class="btn btn-gold" style="margin-top:8px;width:100%;justify-content:center">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="map reveal">
+        <iframe src="https://www.google.com/maps?q=Chennai,India&output=embed" loading="lazy" title="Restaurant location" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

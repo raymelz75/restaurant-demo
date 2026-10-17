@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Your Restaurant Name</title>
+  <meta name="description" content="Photos of our food, ambience and events at Your Restaurant Name. Demo website by Raymelz.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="gallery">
+  <div class="preloader"><div class="plate-loader"></div><span>Preparing your table…</span></div>
+  <div id="site-header"></div>
+
+  <div class="page-hero">
+    <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?auto=format&fit=crop&w=1900&q=75')"></div>
+    <div class="wrap">
+      <div class="crumbs fade-in"><a href="index.html">Home</a> / Gallery</div>
+      <span class="script fade-in d1">A Feast for the Eyes</span>
+      <h1 class="fade-in d2">Our <em>Gallery</em></h1>
+      <p class="fade-in d3">Your food, your space and your happiest moments, beautifully displayed. Great photos make guests hungry and get them booking.</p>
+      <div class="note note-dark fade-in d4"><b>Raymelz note:</b> Tap any photo to open it full-screen. We'll fill this with your own food and ambience shots.</div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="g-filters reveal">
+        <button class="on" data-filter="all">All</button>
+        <button data-filter="food">Food</button>
+        <button data-filter="ambience">Ambience</button>
+        <button data-filter="kitchen">Kitchen</button>
+        <button data-filter="cafe">Café</button>
+      </div>
+      <div class="gallery" data-stagger>
+        <div class="g-item tall" data-cat="food"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy"><span>Dum Biryani</span></div>
+        <div class="g-item wide" data-cat="ambience"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1100&q=75" alt="" loading="lazy"><span>Main dining hall</span></div>
+        <div class="g-item" data-cat="food"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=75" alt="" loading="lazy"><span>Butter Chicken</span></div>
+        <div class="g-item" data-cat="kitchen"><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=600&q=75" alt="" loading="lazy"><span>Plating perfection</span></div>
+        <div class="g-item tall" data-cat="cafe"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy"><span>Coffee cheers</span></div>
+        <div class="g-item" data-cat="food"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=75" alt="" loading="lazy"><span>Tandoori kebabs</span></div>
+        <div class="g-item wide" data-cat="ambience"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1100&q=75" alt="" loading="lazy"><span>Terrace seating</span></div>
+        <div class="g-item" data-cat="kitchen"><img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=600&q=75" alt="" loading="lazy"><span>Fire &amp; flavour</span></div>
+        <div class="g-item" data-cat="cafe"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=75" alt="" loading="lazy"><span>Berry cream cake</span></div>
+        <div class="g-item" data-cat="food"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=75" alt="" loading="lazy"><span>Wood-fired pizza</span></div>
+        <div class="g-item tall" data-cat="ambience"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy"><span>The bar</span></div>
+        <div class="g-item" data-cat="cafe"><img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=600&q=75" alt="" loading="lazy"><span>Pancake brunch</span></div>
+        <div class="g-item wide" data-cat="food"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1100&q=75" alt="" loading="lazy"><span>Chef's tasting spread</span></div>
+        <div class="g-item" data-cat="kitchen"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=600&q=75" alt="" loading="lazy"><span>Fresh prep</span></div>
+        <div class="g-item" data-cat="ambience"><img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=600&q=75" alt="" loading="lazy"><span>Family dinners</span></div>
+        <div class="g-item wide" data-cat="ambience"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=75" alt="" loading="lazy"><span>Evening lounge</span></div>
+        <div class="g-item" data-cat="cafe"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=75" alt="" loading="lazy"><span>Glazed donuts</span></div>
+        <div class="g-item" data-cat="food"><img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=600&q=75" alt="" loading="lazy"><span>Prawn curry</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="reserve-band">
+    <div class="parallax" style="background-image:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1900&q=80')"></div>
+    <div class="wrap reveal">
+      <span class="script">Celebrate With Us</span>
+      <h2>Plan your next <em>event</em> here</h2>
+      <p>Birthdays, anniversaries, kitty parties and corporate dinners. We handle the décor, the menu and the memories.</p>
+      <div class="cta-row"><a href="reservation.html" class="btn btn-gold">Enquire Now</a></div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
